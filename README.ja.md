@@ -3,7 +3,7 @@
 <p align="center">Windows 用デスクトップ音楽プレーヤー</p>
 
 <p align="center">
-  <a href="https://github.com/Yai017/Meowbit/releases/latest/download/Meowbit.exe"><strong>x64 版をダウンロード</strong></a>　·　<a href="https://github.com/Yai017/Meowbit/releases">リリース一覧</a>　·　<a href="https://github.com/Yai017/Meowbit">简体中文</a>　·　<a href="https://github.com/Yai017/Meowbit/blob/readme-images/README.en.md">English</a>
+  <a href="https://github.com/Yai017/Meowbit/releases/latest/download/Meowbit.exe"><strong>ダウンロード</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit/releases">リリース</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit">中文</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit/blob/readme-images/README.en.md">English</a>
 </p>
 
 ![「鐵花飛」の縦型プレーヤー、横長バー、歌詞表示](https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/desktop.png?v=2356b3c2)

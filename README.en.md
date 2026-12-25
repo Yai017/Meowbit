@@ -3,7 +3,7 @@
 <p align="center">A desktop music player for Windows</p>
 
 <p align="center">
-  <a href="https://github.com/Yai017/Meowbit/releases/latest/download/Meowbit.exe"><strong>Download for x64</strong></a>　·　<a href="https://github.com/Yai017/Meowbit/releases">Releases</a>　·　<a href="https://github.com/Yai017/Meowbit">简体中文</a>　·　<a href="https://github.com/Yai017/Meowbit/blob/readme-images/README.ja.md">日本語</a>
+  <a href="https://github.com/Yai017/Meowbit/releases/latest/download/Meowbit.exe"><strong>Download x64</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit/releases">Releases</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit">中文</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit/blob/readme-images/README.ja.md">日本語</a>
 </p>
 
 ![Portrait, wide and lyrics views of 鐵花飛](https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/desktop.png?v=2356b3c2)
