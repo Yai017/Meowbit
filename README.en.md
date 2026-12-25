@@ -1,12 +1,12 @@
-<h1 align="center"><img alt="" src="https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/mark.png" align="absmiddle" width="72">&ensp;Meowbit</h1>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yai017/Caket/readme-images/logo-en-dark.png"><img alt="Caket" src="https://raw.githubusercontent.com/Yai017/Caket/readme-images/logo-en-light.png" width="274"></picture></h1>
 
 <p align="center">A desktop music player for Windows</p>
 
 <p align="center">
-  <a href="https://github.com/Yai017/Meowbit/releases/latest/download/Meowbit.exe"><strong>Download x64</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit/releases">Releases</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit">中文</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit/blob/readme-images/README.ja.md">日本語</a>
+  <a href="https://github.com/Yai017/Caket/releases/latest/download/Caket.exe"><strong>Download x64</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/releases">Releases</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket">中文</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/blob/readme-images/README.ja.md">日本語</a>
 </p>
 
-![Portrait, wide and lyrics views of 鐵花飛](https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/desktop.png?v=2356b3c2)
+![Portrait, wide and lyrics views of 鐵花飛](https://raw.githubusercontent.com/Yai017/Caket/readme-images/desktop.png?v=2356b3c2)
 
 <p align="center">
   <strong>Desktop widget</strong><br>
@@ -15,7 +15,7 @@
 
 <br>
 
-![A cat on the cover of 鐵花飛, surrounded by islands connected by small bridges](https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/islands.png)
+![A cat on the cover of 鐵花飛, surrounded by islands connected by small bridges](https://raw.githubusercontent.com/Yai017/Caket/readme-images/islands.png)
 
 <p align="center">
   <strong>Immersive mode</strong><br>
