@@ -1,12 +1,12 @@
-<h1 align="center"><img alt="" src="https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/mark.png" align="absmiddle" width="72">&ensp;猫饼</h1>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yai017/Caket/readme-images/logo-zh-dark.png"><img alt="猫饼" src="https://raw.githubusercontent.com/Yai017/Caket/readme-images/logo-zh-light.png" width="190"></picture></h1>
 
 <p align="center">Windows 桌面音乐播放器</p>
 
 <p align="center">
-  <a href="https://github.com/Yai017/Meowbit/releases/latest/download/Meowbit.exe"><strong>下载测试版</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit/releases">版本记录</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit/blob/readme-images/README.en.md">English</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Meowbit/blob/readme-images/README.ja.md">日本語</a>
+  <a href="https://github.com/Yai017/Caket/releases/latest/download/Caket.exe"><strong>下载测试版</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/releases">版本记录</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/blob/readme-images/README.en.md">English</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/blob/readme-images/README.ja.md">日本語</a>
 </p>
 
-![《鐵花飛》的竖版播放器、长横栏与歌词视图](https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/desktop.png?v=2356b3c2)
+![《鐵花飛》的竖版播放器、长横栏与歌词视图](https://raw.githubusercontent.com/Yai017/Caket/readme-images/desktop.png?v=2356b3c2)
 
 <p align="center">
   <strong>桌面组件</strong><br>
@@ -15,7 +15,7 @@
 
 <br>
 
-![《鐵花飛》的纯享模式，小猫坐在封面上，岛屿之间有桥相连](https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/islands.png)
+![《鐵花飛》的纯享模式，小猫坐在封面上，岛屿之间有桥相连](https://raw.githubusercontent.com/Yai017/Caket/readme-images/islands.png)
 
 <p align="center">
   <strong>纯享模式</strong><br>
