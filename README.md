@@ -1,20 +1,19 @@
-<h1 align="center">
-  <img alt="" src="https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/mark.png" width="80" height="80"><br>
-  猫饼
-</h1>
+<h1 align="center"><img alt="" src="https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/mark.png" align="absmiddle" width="72">&ensp;猫饼</h1>
 
-<p align="center">Windows 桌面音乐播放器　·　免费　·　无广告</p>
+<p align="center">Windows 桌面音乐播放器</p>
 
 <p align="center">
   <a href="https://github.com/Yai017/Meowbit/releases/latest/download/Meowbit.exe"><strong>下载 x64 版</strong></a>　·　<a href="https://github.com/Yai017/Meowbit/releases">版本记录</a>　·　<a href="https://github.com/Yai017/Meowbit/blob/readme-images/README.en.md">English</a>　·　<a href="https://github.com/Yai017/Meowbit/blob/readme-images/README.ja.md">日本語</a>
 </p>
 
-![《鐵花飛》的竖版播放器、长横栏与歌词视图](https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/desktop.png?v=b043a876)
+![《鐵花飛》的竖版播放器、长横栏与歌词视图](https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/desktop.png?v=2356b3c2)
 
 <p align="center">
   <strong>桌面组件</strong><br>
   组件随封面变色，贴边时自动切换横竖布局，也能只显示歌词。
 </p>
+
+<br>
 
 ![《鐵花飛》的纯享模式，小猫坐在封面上，岛屿之间有桥相连](https://raw.githubusercontent.com/Yai017/Meowbit/readme-images/islands.png)
 
