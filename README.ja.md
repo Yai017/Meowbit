@@ -3,7 +3,7 @@
 <p align="center">Windows 用デスクトップ音楽プレーヤー</p>
 
 <p align="center">
-  <a href="https://github.com/Yai017/Caket/releases/latest/download/Caket.exe"><strong>ダウンロード</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/releases">リリース</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket">中文</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/blob/readme-images/README.en.md">English</a>
+  <a href="https://github.com/Yai017/Caket/releases/latest/download/Caket.exe"><strong>ダウンロード</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket">中文</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/blob/readme-images/README.en.md">English</a>
 </p>
 
 ![白いカモメと青空のジャケットが映る「风的形状」の縦型・横型・歌詞表示](https://raw.githubusercontent.com/Yai017/Caket/readme-images/desktop.png?v=36400a20)
