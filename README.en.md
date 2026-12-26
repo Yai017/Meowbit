@@ -22,4 +22,4 @@
   Album covers in your queue become islands. Walk the cat to an island to play its song.
 </p>
 
-<p align="center"><sub>Windows 10 / 11 x64 · Portable · The app interface is currently in Simplified Chinese only.</sub></p>
+<p align="center"><sub>Windows 10 / 11 x64 · Portable · English / 日本語 / 简体中文</sub></p>
