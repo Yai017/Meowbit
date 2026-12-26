@@ -6,7 +6,7 @@
   <a href="https://github.com/Yai017/Caket/releases/latest/download/Caket.exe"><strong>下载测试版</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/releases">版本记录</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/blob/readme-images/README.en.md">English</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/blob/readme-images/README.ja.md">日本語</a>
 </p>
 
-![《纸船去远方》的竖版播放器与《落日列车》的横版、歌词视图](https://raw.githubusercontent.com/Yai017/Caket/readme-images/desktop.png?v=61e72367)
+![《风的形状》的白鸥封面、横版播放器和歌词视图](https://raw.githubusercontent.com/Yai017/Caket/readme-images/desktop.png?v=36400a20)
 
 <p align="center">
   <strong>桌面组件</strong><br>
