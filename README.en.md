@@ -6,7 +6,7 @@
   <a href="https://github.com/Yai017/Caket/releases/latest/download/Caket.exe"><strong>Download x64</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/releases">Releases</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket">中文</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/blob/readme-images/README.ja.md">日本語</a>
 </p>
 
-![A paper boat on the portrait player and a sunset train on the wide player and lyrics view](https://raw.githubusercontent.com/Yai017/Caket/readme-images/desktop.png?v=61e72367)
+![The same song in three views, with a white gull against a blue sky on the cover](https://raw.githubusercontent.com/Yai017/Caket/readme-images/desktop.png?v=36400a20)
 
 <p align="center">
   <strong>Desktop widget</strong><br>
