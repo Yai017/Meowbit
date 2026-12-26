@@ -22,4 +22,4 @@
   播放队列里的封面连成群岛，小猫走到哪一座，就播放哪一首。
 </p>
 
-<p align="center"><sub>Windows 10 / 11 x64　·　简体中文　·　免安装</sub></p>
+<p align="center"><sub>Windows 10 / 11 x64　·　免安装　·　简体中文 / 日本語 / English</sub></p>
