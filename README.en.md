@@ -6,7 +6,7 @@
   <a href="https://github.com/Yai017/Caket/releases/latest/download/Caket.exe"><strong>Download x64</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/releases">Releases</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket">中文</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/blob/readme-images/README.ja.md">日本語</a>
 </p>
 
-![Portrait, wide and lyrics views of 鐵花飛](https://raw.githubusercontent.com/Yai017/Caket/readme-images/desktop.png?v=2356b3c2)
+![A paper boat on the portrait player and a sunset train on the wide player and lyrics view](https://raw.githubusercontent.com/Yai017/Caket/readme-images/desktop.png?v=61e72367)
 
 <p align="center">
   <strong>Desktop widget</strong><br>
@@ -15,7 +15,7 @@
 
 <br>
 
-![A cat on the cover of 鐵花飛, surrounded by islands connected by small bridges](https://raw.githubusercontent.com/Yai017/Caket/readme-images/islands.png)
+![A cat sits on a moonlit album cover among islands linked by wooden bridges](https://raw.githubusercontent.com/Yai017/Caket/readme-images/islands.png?v=e71b71cd)
 
 <p align="center">
   <strong>Immersive mode</strong><br>

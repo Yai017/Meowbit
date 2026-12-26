@@ -6,7 +6,7 @@
   <a href="https://github.com/Yai017/Caket/releases/latest/download/Caket.exe"><strong>ダウンロード</strong></a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/releases">リリース</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket">中文</a>&nbsp;·&nbsp;<a href="https://github.com/Yai017/Caket/blob/readme-images/README.en.md">English</a>
 </p>
 
-![「鐵花飛」の縦型プレーヤー、横長バー、歌詞表示](https://raw.githubusercontent.com/Yai017/Caket/readme-images/desktop.png?v=2356b3c2)
+![「纸船去远方」の縦型プレーヤーと「落日列车」の横長バー・歌詞画面](https://raw.githubusercontent.com/Yai017/Caket/readme-images/desktop.png?v=61e72367)
 
 <p align="center">
   <strong>デスクトップウィジェット</strong><br>
@@ -15,7 +15,7 @@
 
 <br>
 
-![「鐵花飛」のジャケットの上に座る猫と、橋でつながった島々](https://raw.githubusercontent.com/Yai017/Caket/readme-images/islands.png)
+![月夜のジャケットに座る猫と、木の橋でつながったアルバムの島々](https://raw.githubusercontent.com/Yai017/Caket/readme-images/islands.png?v=e71b71cd)
 
 <p align="center">
   <strong>没入モード</strong><br>
